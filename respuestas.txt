@@ -1,0 +1,14 @@
+1. EL punto mas debil suele ser la gestion de claves. Si la clave privada 
+se roba todo queda comprometido
+
+2. Cuando se requiere rapidez y los usuarios ya se comparten una clave
+segura de antemano
+
+3.
+ -Requisito de seguridad: identifica amenazas
+-Diseño seguro: arquitectura que incluya medidas de proteccion
+-Codificacion segura: buenas practicas para que se eviten las 
+vulnerabilidaes
+-Pruebas de seguridad: test de penetracion analisis estatico y dinamico
+-Implementacion y mantenimiento: aplicar parches, monitorear, actualizar
+librerias y dependencias
